@@ -1,4 +1,4 @@
-package com.learn;
+package com.learn.day01;
 
 import org.openqa.selenium.By;
 import org.openqa.selenium.WebDriver;
@@ -17,18 +17,24 @@ public class Day01_3 {
       //openChrome("https://www.baidu.com");
       //openFirefox("https://www.baidu.com");
       //openEdge("https://www.baidu.com");
-        WebDriver driver = openBrowser("chrome");
-        driver.get("https://www.baidu.com");
-        Thread.sleep(3000);
-        driver.quit();
-        WebDriver driver1= openBrowser("firefox");
-        driver1.get("https://www.baidu.com");
-        Thread.sleep(3000);
-        driver1.quit();
-        WebDriver driver2= openBrowser("edge");
-        driver2.get("https://www.baidu.com");
-        Thread.sleep(3000);
-        driver2.quit();
+//        WebDriver driver = openBrowser("chrome");
+//        driver.get("https://www.baidu.com");
+//        Thread.sleep(3000);
+//        driver.quit();
+//        WebDriver driver1= openBrowser("firefox");
+//        driver1.get("https://www.baidu.com");
+//        Thread.sleep(3000);
+//        driver1.quit();
+//        WebDriver driver2= openBrowser("edge");
+//        driver2.get("https://www.baidu.com");
+//        Thread.sleep(3000);
+//        driver2.quit();
+        WebDriver driver3 = openBrowser("chrome1");
+        if(driver3==null){
+            System.out.println("浏览器名称错误");
+        }else {
+            driver3.get("https://www.baidu.com");
+        }
 
     }
     public static void openChrome(String url) throws InterruptedException {
